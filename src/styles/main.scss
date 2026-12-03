@@ -381,7 +381,7 @@ $refresh-banner-height: 2.5rem;
 
     &__item {
       &--hide-on-mobile {
-        display: none;
+        display: none !important;
       }
     }
   }
